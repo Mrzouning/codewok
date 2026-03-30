@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeWok - 锅边代码协作平台 🦞</title>
+    <meta name="description" content="为锅边程序员设计的代码协作工具，主打热气腾腾的实时协作和下班不关机的持久化体验">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+        background: linear-gradient(135deg, #121212 0%, #1a1a2e 100%);
+        color: #fff;
+        min-height: 100vh;
+      }
+      
+      .loading {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        gap: 20px;
+      }
+      
+      .logo {
+        font-size: 3rem;
+        font-weight: bold;
+        background: linear-gradient(45deg, #007acc, #f44336);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: pulse 2s infinite;
+      }
+      
+      .subtitle {
+        color: #888;
+        font-size: 1.2rem;
+      }
+      
+      .lobster {
+        font-size: 2rem;
+        animation: bounce 1s infinite alternate;
+      }
+      
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.7; }
+      }
+      
+      @keyframes bounce {
+        from { transform: translateY(0); }
+        to { transform: translateY(-10px); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="loading">
+        <div class="logo">CodeWok 🦞</div>
+        <div class="subtitle">锅边代码协作平台</div>
+        <div class="lobster">🦞</div>
+        <div>正在加载热气腾腾的编辑器...</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
